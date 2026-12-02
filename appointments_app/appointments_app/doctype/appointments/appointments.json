@@ -7,6 +7,7 @@
  "field_order": [
   "petient_name",
   "contact_number",
+  "shift",
   "column_break_pyww",
   "clinic",
   "date",
@@ -61,13 +62,19 @@
   {
    "fieldname": "column_break_pyww",
    "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Link",
+   "label": "shift",
+   "options": "Schedule Shift"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-12-02 12:16:09.313730",
+ "modified": "2026-12-02 12:32:57.692406",
  "modified_by": "Administrator",
  "module": "Appointments App",
  "name": "Appointments",
