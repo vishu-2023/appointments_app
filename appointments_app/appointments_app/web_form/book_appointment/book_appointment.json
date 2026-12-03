@@ -20,7 +20,7 @@
  "list_columns": [],
  "login_required": 0,
  "max_attachment_size": 0,
- "modified": "2026-12-02 12:34:21.093769",
+ "modified": "2026-12-02 14:35:46.737191",
  "modified_by": "Administrator",
  "module": "Appointments App",
  "name": "book-appointment",
@@ -32,6 +32,7 @@
  "show_sidebar": 0,
  "success_message": "TODO : SHOW queue number hear",
  "success_title": "Appointment Booked",
+ "success_url": "http://appointments.local:8000/succes-with-queue?queue_number=2",
  "title": "Book Appointment",
  "web_form_fields": [
   {
